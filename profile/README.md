@@ -8,10 +8,11 @@ Extract timestamped captions (`JSON`, `Markdown`, `SRT`, `plain text`) and deter
 - **API Docs & OpenAPI 3.1:** [https://transcriptfeed.com/docs](https://transcriptfeed.com/docs) · [OpenAPI JSON](https://transcriptfeed.com/openapi.json) · [llms.txt](https://transcriptfeed.com/llms.txt)
 - **Pricing:** [https://transcriptfeed.com/pricing](https://transcriptfeed.com/pricing)
 - **MCP Setup Guide:** [https://transcriptfeed.com/mcp-guide](https://transcriptfeed.com/mcp-guide) (`POST https://transcriptfeed.com/mcp`)
+- **Official MCP Registry:** [`io.github.transcriptfeed/transcriptfeed-mcp` (`v0.1.0`)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.transcriptfeed%2Ftranscriptfeed-mcp/versions/0.1.0)
 - **Live Status:** [https://transcriptfeed.com/status](https://transcriptfeed.com/status)
 - **Tools & Guides:** [Quota Calculator & Browser RAG Chunker](https://transcriptfeed.com/tools/quota-calculator) · [RAG Chunking Guide](https://transcriptfeed.com/guides/youtube-transcripts-for-rag)
 
-## Official Repositories & SDKs
+## Official Repositories, SDKs & Integrations
 
 | Package / Repo | Description | Install / Quick Link |
 | --- | --- | --- |
@@ -21,6 +22,7 @@ Extract timestamped captions (`JSON`, `Markdown`, `SRT`, `plain text`) and deter
 | [`transcriptfeed/transcriptfeed-python`](https://github.com/transcriptfeed/transcriptfeed-python) | Sync & async (`httpx`) Python SDK (`v0.1.0`) + runnable RAG notebook | [Open in Colab](https://colab.research.google.com/github/transcriptfeed/transcriptfeed-python/blob/main/notebooks/youtube_transcript_rag_pipeline.ipynb) |
 | [`transcriptfeed/transcriptfeed-js`](https://github.com/transcriptfeed/transcriptfeed-js) | Zero-dependency native `fetch` TypeScript/JS SDK (`v0.1.0`, ESM + JSR config) | `npm install github:transcriptfeed/transcriptfeed-js#v0.1.0` |
 | [`transcriptfeed/n8n-nodes-transcriptfeed`](https://github.com/transcriptfeed/n8n-nodes-transcriptfeed) | MIT n8n community node (`usableAsTool: true`) + 2 workflow templates | [Workflows](https://github.com/transcriptfeed/n8n-nodes-transcriptfeed/tree/main/workflows) |
+| [`transcriptfeed/dify-plugin-transcriptfeed`](https://github.com/transcriptfeed/dify-plugin-transcriptfeed) | MIT 8-tool Dify plugin (`v0.1.0`, 0-credit `/v1/account` auth validation) | [Marketplace PR #4567](https://github.com/langgenius/dify-plugins/pull/4567) |
 
 ## Pricing Summary (Option B — Non-Expiring PAYG)
 
