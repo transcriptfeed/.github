@@ -22,7 +22,7 @@ Extract timestamped captions (`JSON`, `Markdown`, `SRT`, `plain text`) and deter
 | [`transcriptfeed/transcriptfeed-python`](https://github.com/transcriptfeed/transcriptfeed-python) | Sync & async (`httpx`) Python SDK (`v0.1.0`) + runnable RAG notebook | [Open in Colab](https://colab.research.google.com/github/transcriptfeed/transcriptfeed-python/blob/main/notebooks/youtube_transcript_rag_pipeline.ipynb) |
 | [`transcriptfeed/transcriptfeed-js`](https://github.com/transcriptfeed/transcriptfeed-js) | Zero-dependency native `fetch` TypeScript/JS SDK (`v0.1.0`, ESM + JSR config) | `npm install github:transcriptfeed/transcriptfeed-js#v0.1.0` |
 | [`transcriptfeed/n8n-nodes-transcriptfeed`](https://github.com/transcriptfeed/n8n-nodes-transcriptfeed) | MIT n8n community node (`usableAsTool: true`) + 2 workflow templates | [Workflows](https://github.com/transcriptfeed/n8n-nodes-transcriptfeed/tree/main/workflows) |
-| [`transcriptfeed/dify-plugin-transcriptfeed`](https://github.com/transcriptfeed/dify-plugin-transcriptfeed) | MIT 8-tool Dify plugin (`v0.1.0`, 0-credit `/v1/account` auth validation) | [Marketplace PR #4567](https://github.com/langgenius/dify-plugins/pull/4567) |
+| [`transcriptfeed/dify-plugin-transcriptfeed`](https://github.com/transcriptfeed/dify-plugin-transcriptfeed) | MIT 8-tool Dify plugin (`v0.1.0`, 0-credit `/v1/account` auth validation) | [Dify Marketplace](https://marketplace.dify.ai/plugin/transcriptfeed/transcriptfeed) ([PR #4567](https://github.com/langgenius/dify-plugins/pull/4567)) |
 
 ## Pricing Summary (Option B — Non-Expiring PAYG)
 
